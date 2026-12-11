@@ -1,8 +1,10 @@
-<h2> Hi, I'm madrobot!</h2>
-<img align='right' src="https://github-readme-stats.vercel.app/api?username=mad-robot&show_icons=true&theme=radical" width="380">
-<p><em>Security Engineer and Bugbounty Hunter <br>
- <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+### Santhosh Kumar (madrobot)
 
-[![Twitter: madrobot](https://img.shields.io/twitter/follow/madrobot_?style=flat-square)](https://twitter.com/madrobot_)
-[![GitHub madrobot](https://img.shields.io/github/followers/mad-robot?label=follow%20github&style=flat-square)](https://github.com/mad-robot)
+Security engineer. Bug bounty 2016–2021, back in 2026 · Synack Red Team · 6× Apple HoF.
+Now working on AI security, LLMs and the tools I build.
+
+- [Spartan](https://github.com/Mad-robot/Spartan): recon automation
+- [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pulls?q=author%3AMad-robot): 63 templates across 51 PRs
+- [SSRF series](https://medium.com/@madrobot) on Medium, cited in PayloadsAllTheThings
+- [Fundstash](https://fundstash.app): privacy-first expense tracker (beta)
+- X: [@Madrobot_](https://x.com/Madrobot_)
