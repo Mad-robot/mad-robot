@@ -15,7 +15,5 @@ Working on AI security, LLM agents and the tools I build.
 - 🔗 **[SSRF series](https://medium.com/@madrobot/ssrf-server-side-request-forgery-types-and-ways-to-exploit-it-part-1-29d034c27978)**: three-part write-up (2019)
 - 🧾 **[Fundstash](https://fundstash.app)**: privacy-first expense tracker (beta)
 
-#### Elsewhere
-
-[X / @Madrobot_](https://x.com/Madrobot_)
+More on X: [@Madrobot_](https://x.com/Madrobot_)
 
